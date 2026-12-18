@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خط أنابيب العملاء — CRM عربي</title>
+<meta name="description" content="نظام إدارة علاقات عملاء عربي RTL: مراحل بيع، متابعات، مؤشرات تحويل، وتصدير CSV يفتح في Excel بالعربية.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>خط أنابيب العملاء</h1>
+    <p class="sub">CRM عربي للأنشطة الصغيرة — بيانات تجريبية للعرض، تُحفظ تعديلاتك في متصفحك</p>
+  </div>
+  <div class="actions">
+    <button id="exportBtn" type="button">تصدير CSV</button>
+    <button id="addBtn" type="button" class="primary">+ عميل جديد</button>
+  </div>
+</header>
+
+<section class="stats" aria-label="مؤشرات">
+  <article><span>كل العملاء</span><strong id="statTotal">0</strong></article>
+  <article><span>قيمة الفرص المفتوحة</span><strong id="statOpen">$0</strong></article>
+  <article><span>مبيعات محققة</span><strong id="statWon">$0</strong></article>
+  <article><span>نسبة الإغلاق</span><strong id="statConv">0%</strong></article>
+  <article class="alert"><span>متابعات متأخرة</span><strong id="statOverdue">0</strong></article>
+</section>
+
+<div class="toolbar">
+  <input id="search" type="search" placeholder="ابحث بالاسم أو الشركة أو الهاتف…" aria-label="بحث">
+  <select id="stageFilter" aria-label="تصفية بالمرحلة"><option value="all">كل المراحل</option></select>
+</div>
+
+<main id="board" class="board" aria-live="polite"></main>
+
+<dialog id="leadDialog">
+  <form id="leadForm" method="dialog">
+    <h2 id="dialogTitle">عميل جديد</h2>
+    <label>الاسم *<input name="name" required></label>
+    <label>الشركة<input name="company"></label>
+    <label>الهاتف (واتساب) *<input name="phone" required inputmode="tel" placeholder="0771234567"></label>
+    <label>القيمة المتوقعة $<input name="value" type="number" min="0" step="0.01" value="0"></label>
+    <label>المرحلة<select name="stage" id="stageSelect"></select></label>
+    <label>المصدر<input name="source" placeholder="واتساب / إحالة / إعلان"></label>
+    <label>المتابعة القادمة<input name="nextFollowUp" type="date"></label>
+    <label>ملاحظات<textarea name="notes" rows="2"></textarea></label>
+    <p id="formError" class="error" role="alert"></p>
+    <div class="actions">
+      <button type="button" id="cancelBtn">إلغاء</button>
+      <button type="submit" class="primary">حفظ</button>
+    </div>
+  </form>
+</dialog>
+
+<footer>مشروع عرض ببيانات تجريبية — المنطق مختبر آلياً (tests/logic.test.js)</footer>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
