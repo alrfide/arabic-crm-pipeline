@@ -1,5 +1,8 @@
 # نظام عملاء عربي — Arabic CRM Pipeline
 
+**Live demo:** https://alrfide.github.io/arabic-crm-pipeline/
+
+
 ![cover](docs/cover.png)
 
 > مشروع عرض (showcase) ببيانات تجريبية. افتح `index.html` أو جرّب الديمو الحي على GitHub Pages.
