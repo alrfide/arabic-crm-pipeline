@@ -33,3 +33,12 @@ HTML/CSS/JavaScript خالص · منطق أعمال نقي مفصول (`logic.js
 Arabic RTL CRM for small businesses: six-stage sales pipeline board with per-stage values, live KPIs (open pipeline value, won revenue, close rate, overdue follow-ups), Arabic search/filter, validated lead CRUD persisted in localStorage, one-tap WhatsApp outreach, and BOM CSV export that opens correctly in Excel. Zero dependencies, pure business logic shared between browser and Node tests (8 passing).
 
 بناء: عبد العليم الرفيد — github.com/alrfide
+
+---
+
+## اطلب نظاماً مشابهاً لنشاطك
+
+أبني مواقع وأنظمة عربية RTL للمطاعم والمتاجر والعيادات والمعاهد: صفحة طلب واتساب، منيو QR، حجز مواعيد، لوحة تحكم، أو شات بوت دعم — بتصميم بهوية نشاطك وتسليم سريع.
+
+- واتساب: https://wa.me/967771796368
+- ملفي وخدماتي على Contra: https://contra.com/abdulaleem_alrfide_gvhbctkn
